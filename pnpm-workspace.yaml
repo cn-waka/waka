@@ -1,0 +1,11 @@
+packages:
+  - 'packages/*'
+  - 'apps/*'
+minimumReleaseAgeExclude:
+  - '@intlify/core-base@11.5.3'
+  - '@intlify/devtools-types@11.5.3'
+  - '@intlify/message-compiler@11.5.3'
+  - '@intlify/shared@11.5.3'
+  - vue-i18n@11.5.3
+allowBuilds:
+  vue-demi: true

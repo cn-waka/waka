@@ -1,0 +1,29 @@
+{
+  "name": "@waka/app-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@waka/core": "workspace:*",
+    "@waka/platform-web": "workspace:*",
+    "@waka/ui": "workspace:*",
+    "@tanstack/vue-query": "^5.108.9",
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.5",
+    "vite-plugin-pwa": "^2.0.0",
+    "vue-tsc": "^3.4.4"
+  }
+}

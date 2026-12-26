@@ -1,0 +1,93 @@
+import { createI18n } from 'vue-i18n';
+
+const messages = {
+  'zh-CN': {
+    appTitle: 'Waka 起始页',
+    home: '主页',
+    edit: '编辑布局',
+    done: '完成编辑',
+    addWidget: '添加小部件',
+    editWidget: '编辑小部件',
+    configureWidget: '配置小部件',
+    save: '保存',
+    back: '返回',
+    searchPlaceholder: '搜索小部件...',
+    configInvalid: '配置参数校验失败，请检查输入项后重试。',
+    settings: '设置',
+    platform: {
+      extension: '浏览器插件',
+      web: '桌面网页版',
+      h5: '移动端 H5',
+    },
+    settingsModal: {
+      title: '外观与通用设置',
+      theme: '主题色系（OKLCH 引擎）',
+      colorScheme: '色彩模式',
+      dark: '深色',
+      light: '浅色',
+      system: '跟随系统',
+      backupTitle: '本地数据备份',
+      exportJson: '导出 JSON 备份',
+      importJson: '导入备份',
+    },
+    widgets: {
+      clock: '世界时钟',
+      tasks: '待办清单',
+      notes: '随手笔记',
+      bookmark: '快捷书签',
+      focus: '今日专注',
+      yearProgress: '年度进度',
+      stash: '暂存箱 (Tab Stash)',
+      rss: 'RSS 订阅',
+    },
+  },
+  en: {
+    appTitle: 'Waka Startpage',
+    home: 'Home',
+    edit: 'Edit Layout',
+    done: 'Done',
+    addWidget: 'Add Widget',
+    editWidget: 'Edit Widget',
+    configureWidget: 'Configure Widget',
+    save: 'Save',
+    back: 'Back',
+    searchPlaceholder: 'Search widgets...',
+    configInvalid: 'Invalid configuration. Please check your inputs.',
+    settings: 'Settings',
+    platform: {
+      extension: 'Extension',
+      web: 'Desktop Web',
+      h5: 'Mobile H5',
+    },
+    settingsModal: {
+      title: 'Appearance & Settings',
+      theme: 'Color Theme (OKLCH Engine)',
+      colorScheme: 'Color Scheme',
+      dark: 'Dark',
+      light: 'Light',
+      system: 'System',
+      backupTitle: 'Local Backup',
+      exportJson: 'Export JSON',
+      importJson: 'Import JSON',
+    },
+    widgets: {
+      clock: 'Clock',
+      tasks: 'Tasks',
+      notes: 'Notes',
+      bookmark: 'Bookmark',
+      focus: "Today's Focus",
+      yearProgress: 'Year Progress',
+      stash: 'Tab Stash',
+      rss: 'RSS Feed',
+    },
+  },
+};
+
+export function createStartpageI18n(locale: 'zh-CN' | 'en' = 'zh-CN') {
+  return createI18n({
+    legacy: false,
+    locale,
+    fallbackLocale: 'zh-CN',
+    messages,
+  });
+}

@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@custom-variant compact (.compact-mode-active &);
+
+@theme {
+  --color-surface: var(--ds-surface);
+  --color-surface-solid: var(--ds-surface-solid);
+  --color-surface-sunken: var(--ds-surface-sunken);
+  --color-surface-elevated: var(--ds-surface-elevated);
+  --color-surface-edge: var(--ds-surface-edge);
+  --color-control: var(--ds-control);
+  --color-control-hover: var(--ds-control-hover);
+  --color-control-edge: var(--ds-control-edge);
+  --color-accent: var(--ds-accent);
+  --color-accent-hover: var(--ds-accent-hover);
+  --color-on-accent: var(--ds-on-accent);
+  --color-accent-border: var(--ds-accent-border);
+  --color-text-primary: var(--ds-text-primary);
+  --color-text-subtle: var(--ds-text-subtle);
+  --color-text-placeholder: var(--ds-text-placeholder);
+  --color-icon: var(--ds-icon);
+  --color-frosted: var(--ds-frosted);
+  --color-frosted-strong: var(--ds-frosted-strong);
+  --color-divider: var(--ds-divider);
+  --color-ghost-hover: var(--ds-ghost-hover);
+  --color-status-up: var(--ds-status-up);
+  --color-status-down: var(--ds-status-down);
+}
+
+:root {
+  color-scheme: dark light;
+  --ds-surface: oklch(0.32 0.08 160 / 0.82);
+  --ds-surface-solid: oklch(0.32 0.08 160);
+  --ds-surface-sunken: oklch(0.22 0.06 160);
+  --ds-surface-elevated: oklch(0.36 0.08 160);
+  --ds-surface-edge: oklch(0.45 0.08 160 / 0.42);
+  --ds-control: oklch(0.4 0.08 160);
+  --ds-control-hover: oklch(0.44 0.08 160);
+  --ds-control-edge: oklch(0.87 0.02 160 / 0.22);
+  --ds-accent: oklch(0.61 0.13 160);
+  --ds-accent-hover: oklch(0.66 0.13 160);
+  --ds-on-accent: oklch(0.16 0.02 160);
+  --ds-accent-border: oklch(0.61 0.13 160);
+  --ds-text-primary: oklch(0.98 0.01 160);
+  --ds-text-subtle: oklch(0.82 0.02 160);
+  --ds-text-placeholder: oklch(0.7 0.02 160);
+  --ds-icon: oklch(0.87 0.02 160);
+  --ds-frosted: oklch(0.98 0.01 160 / 0.1);
+  --ds-frosted-strong: oklch(0.98 0.01 160 / 0.18);
+  --ds-divider: oklch(0.98 0.01 160 / 0.14);
+  --ds-ghost-hover: oklch(0.98 0.01 160 / 0.08);
+  --ds-status-up: oklch(0.61 0.13 150);
+  --ds-status-down: oklch(0.61 0.16 25);
+  --ds-page-bg: radial-gradient(circle at 18% 20%, oklch(0.36 0.11 155) 0%, oklch(0.2 0.06 162) 50%, oklch(0.14 0.03 175) 100%);
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100dvh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  color: var(--ds-text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.startpage-backdrop {
+  background-image:
+    radial-gradient(circle, color-mix(in oklab, var(--ds-text-primary) 16%, transparent) 1px, transparent 1px),
+    var(--ds-page-bg);
+  background-size: 28px 28px, cover;
+  background-position: center, center;
+}
+
+.theme-hide-dot-pattern .startpage-backdrop {
+  background-image: var(--ds-page-bg);
+  background-size: cover;
+  background-position: center;
+}
+
+.widget-surface {
+  background: var(--ds-surface);
+  box-shadow: inset 0 0 0 1.5px var(--ds-surface-edge), 0 8px 24px -8px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(18px);
+}
+
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}

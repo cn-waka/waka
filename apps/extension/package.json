@@ -1,0 +1,35 @@
+{
+  "name": "@waka/app-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "wxt prepare",
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build",
+    "build:firefox": "wxt build -b firefox",
+    "zip": "wxt zip",
+    "zip:firefox": "wxt zip -b firefox",
+    "typecheck": "wxt prepare && vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@waka/core": "workspace:*",
+    "@waka/platform-extension": "workspace:*",
+    "@waka/ui": "workspace:*",
+    "@tanstack/vue-query": "^5.108.9",
+    "lucide-vue-next": "^1.0.0",
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48",
+    "webextension-polyfill": "^0.12.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/webextension-polyfill": "^0.12.5",
+    "@wxt-dev/module-vue": "^1.0.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.4.4",
+    "wxt": "^0.21.5"
+  }
+}

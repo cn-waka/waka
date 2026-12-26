@@ -1,0 +1,26 @@
+{
+  "name": "waka",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.28.5",
+  "scripts": {
+    "dev:web": "pnpm --filter @waka/app-web dev",
+    "dev:ext": "pnpm --filter @waka/app-extension dev",
+    "dev:ext:ff": "pnpm --filter @waka/app-extension dev:firefox",
+    "build:web": "pnpm --filter @waka/app-web build",
+    "build:ext": "pnpm --filter @waka/app-extension build",
+    "build:ext:ff": "pnpm --filter @waka/app-extension build:firefox",
+    "build": "pnpm run build:web && pnpm run build:ext",
+    "typecheck": "pnpm --filter @waka/app-web typecheck && pnpm --filter @waka/app-extension typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "fmt": "biome check --write ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.16",
+    "@types/node": "^25.9.3",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

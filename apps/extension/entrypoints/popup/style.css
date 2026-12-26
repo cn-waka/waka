@@ -1,0 +1,11 @@
+@import "@waka/ui/tokens.css";
+@source "../../../../packages/ui/src";
+@source "./";
+
+html,
+body,
+#app {
+  height: auto;
+  min-height: 220px;
+  overflow: auto;
+}
